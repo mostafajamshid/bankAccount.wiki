@@ -83,6 +83,7 @@ after bulk delete:
 **6-Transfer Money (GET localhost:8080/gambank/api/account/transfer?from={id}&to={id}&amount={amount})**
 
 `curl -X GET -H 'Content-Type:application/json' -i localhost:8080/gambank/api/account/transfer?from=4&to=5&amount=1000 `
+
 before transfer money:
 
 ![](https://832701ebcfebacf4e434d5e275088f4195a609ad.googledrive.com/host/0ByvX9dE_kmzlRXhiSS1GY0QzLTg/11beforTransfer.jpg)
