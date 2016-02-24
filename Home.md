@@ -3,17 +3,19 @@ Welcome to the bankAccount wiki!
 # GamBank Account Sample
 
 
-## This application features:
+### This application features:
 
-### 1-add a new account to accounts
+_1-add a new account to accounts_
 
-### 2-search account by account owner, account number or account type
+_2-search account by account owner, account number or account type_
 
-### 3-delete one (or multiple accounts simultaneously) from the system
+_3-delete one (or multiple accounts simultaneously) from the system_
 
-### 4-update account information in the system (except account number)
+_4-update account information in the system (except account number)_
 
-### 5-transfer money from one account to another one if the same type
+_5-transfer money from one account to another one if the same type_
+
+
 
 All action is done in rest way I explained in detail that:
 
