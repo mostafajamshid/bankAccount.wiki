@@ -46,11 +46,11 @@ All action is done in rest way I explained in detail that:
 **4-1-Search acounts by owner name(GET http://localhost:8080/gambank/api/account/byowner?owner={Owner}**
 
 `curl -X GET -H 'Content-Type:application/json' -i localhost:8080/gambank/api/account/byowner?owner=Mostafa`
-![](https://832701ebcfebacf4e434d5e275088f4195a609ad.googledrive.com/host/0ByvX9dE_kmzlRXhiSS1GY0QzLTg/10getByType.jpg)
+![](https://832701ebcfebacf4e434d5e275088f4195a609ad.googledrive.com/host/0ByvX9dE_kmzlRXhiSS1GY0QzLTg/08getByOwner.jpg)
 **4-2-Search acounts by type name(GET http://localhost:8080/gambank/api/account/bytype?type={Type}**
 
 `curl -X GET -H 'Content-Type:application/json' -i localhost:8080/gambank/api/account/bytype?type=SAVING`
-![](https://832701ebcfebacf4e434d5e275088f4195a609ad.googledrive.com/host/0ByvX9dE_kmzlRXhiSS1GY0QzLTg/08getByOwner.jpg)
+![](https://832701ebcfebacf4e434d5e275088f4195a609ad.googledrive.com/host/0ByvX9dE_kmzlRXhiSS1GY0QzLTg/10getByType.jpg)
 **4-3-Search acounts by account number(GET http://localhost:8080/gambank/api/account/bynumber?number={Number}**
 
 `curl -X GET -H 'Content-Type:application/json' -i localhost:8080/gambank/api/account/bynumber?number=4 `
@@ -59,10 +59,16 @@ All action is done in rest way I explained in detail that:
 
 `curl -X DELETE -H -i localhost:8080/gambank/api/account/7`
 ![](https://832701ebcfebacf4e434d5e275088f4195a609ad.googledrive.com/host/0ByvX9dE_kmzlRXhiSS1GY0QzLTg/05deleteAcount.jpg)
+
+after delete 
+![](https://832701ebcfebacf4e434d5e275088f4195a609ad.googledrive.com/host/0ByvX9dE_kmzlRXhiSS1GY0QzLTg/06deleteResult.jpg)
+
 **5-1-Delete multiple account (GET localhost:8080/gambank/api/account/delete?{id}&{id}&{id}...)**
 
+
 `curl -X GET -H -i localhost:8080/gambank/api/account/delete?id=1&id=2&id=3&id=4`
-befor bulk delete:
+
+before bulk delete:
 
 ![](https://832701ebcfebacf4e434d5e275088f4195a609ad.googledrive.com/host/0ByvX9dE_kmzlRXhiSS1GY0QzLTg/14beforBulkDelete.jpg)
 
@@ -75,16 +81,17 @@ after bulk delete:
 ![](https://832701ebcfebacf4e434d5e275088f4195a609ad.googledrive.com/host/0ByvX9dE_kmzlRXhiSS1GY0QzLTg/16afterBulkDelete.jpg)
 
 **6-Transfer Money (GET localhost:8080/gambank/api/account/transfer?from={id}&to={id}&amount={amount})**
+
 `curl -X GET -H 'Content-Type:application/json' -i localhost:8080/gambank/api/account/transfer?from=4&to=5&amount=1000 `
-befor bulk delete:
+before transfer money:
 
 ![](https://832701ebcfebacf4e434d5e275088f4195a609ad.googledrive.com/host/0ByvX9dE_kmzlRXhiSS1GY0QzLTg/11beforTransfer.jpg)
 
-bulk delete:
+transferring :
 
 ![](https://832701ebcfebacf4e434d5e275088f4195a609ad.googledrive.com/host/0ByvX9dE_kmzlRXhiSS1GY0QzLTg/12transfer.jpg)
 
-after bulk delete:
+after transfer money:
 
 ![](https://832701ebcfebacf4e434d5e275088f4195a609ad.googledrive.com/host/0ByvX9dE_kmzlRXhiSS1GY0QzLTg/13afterTransfer.jpg)
 If their type is different get message "Accounts Type dose not match for account: 4 and 5" 
