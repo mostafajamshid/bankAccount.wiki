@@ -27,7 +27,7 @@ All action is done in rest way I explained in detail that:
 **2-Add a new account(POST http://localhost:8080/gambank/api/account)**
 
 `curl X POST -H "Content-Type:application/json" -d '{"accountOwner": "Mostafa","accountType": "DEPOSIT","balance": 789000}' -i localhost:8080/gambank/api/account `
-
+![](https://832701ebcfebacf4e434d5e275088f4195a609ad.googledrive.com/host/0ByvX9dE_kmzlRXhiSS1GY0QzLTg/02getAccount.jpg)
 **3-Update an account(PUT http://localhost:8080/gambank/api/account/{id})**
 
 `curl -X PUT -H 'Content-Type:application/json' -d '{"accountOwner": "Jmashid","accountType": "SAVING","balance": 10000}' -i localhost:8080/gambank/api/account/7 `
